@@ -1,0 +1,33 @@
+2026-12-02 22:35:46 | INFO    | ======================================================================
+2026-12-02 22:35:46 | INFO    | INICIO DA PIPELINE
+2026-12-02 22:35:46 | INFO    | ENTRADA | hash do arquivo bruto: a3dddd54e84d5c68
+2026-12-02 22:35:46 | INFO    | LEITURA | entrada: Dataset_indicadores_cardiovasculares.zip | 254880 linhas x 23 colunas
+2026-12-02 22:35:46 | INFO    | INSPECAO | 23 colunas | tipos: {'float64': 21, 'int64': 2}
+2026-12-02 22:35:47 | INFO    | QUALIDADE | ausentes: {'BMI': 5025, 'MentHlth': 804, 'PhysHlth': 2209}
+2026-12-02 22:35:47 | INFO    | QUALIDADE | repeticoes: {'ids_repetidos': 1200, 'copias_exatas': 1200, 'ids_repetidos_com_respostas_diferentes': 0, 'respostas_iguais_ids_diferentes': 22806}
+2026-12-02 22:35:47 | INFO    | QUALIDADE | fora_do_dominio: {'HighBP': 652, 'Age': 402}
+2026-12-02 22:35:47 | INFO    | QUALIDADE | bmi: {'minimo': -5.0, 'maximo': 160.0, 'abaixo_do_limite': 201, 'acima_do_limite': 505}
+2026-12-02 22:35:49 | INFO    | GRAFICOS | 4 arquivos salvos em graficos/
+2026-12-02 22:35:49 | INFO    | LIMPEZA | copias exatas (ID + respostas) | antes: 254880 | removidas: 1200 | depois: 253680
+2026-12-02 22:35:49 | INFO    | LIMPEZA | HighBP: 650 valores fora do dominio -> ausente | valores encontrados: {9.0: 650}
+2026-12-02 22:35:50 | INFO    | LIMPEZA | Age: 400 valores fora do dominio -> ausente | valores encontrados: {99.0: 400}
+2026-12-02 22:35:50 | INFO    | LIMPEZA | BMI: 700 valores fora da faixa 12 a 98 -> ausente | valores encontrados: {-5.0: 200, 126.0: 22, 130.0: 21, 136.0: 19, 133.0: 18}
+2026-12-02 22:35:50 | INFO    | DIVISAO | semente: 42 | estratificada por HeartDiseaseorAttack | treino: 202944 (80.0%) | teste: 50736 (20.0%)
+2026-12-02 22:35:50 | INFO    | DIVISAO | proporcao do alvo = 1 | treino: 0.0942 | teste: 0.0942
+2026-12-02 22:35:50 | INFO    | AJUSTE (somente treino) | valores de imputacao: {'BMI': 27.0, 'MentHlth': 0.0, 'PhysHlth': 0.0, 'HighBP': 0.0, 'Age': 9.0}
+2026-12-02 22:35:50 | INFO    | IMPUTACAO | treino | valores preenchidos por coluna: {'BMI': 4531, 'MentHlth': 638, 'PhysHlth': 1742, 'HighBP': 529, 'Age': 327}
+2026-12-02 22:35:50 | INFO    | TIPOS | treino | 23 colunas convertidas para inteiro
+2026-12-02 22:35:50 | INFO    | IMPUTACAO | teste | valores preenchidos por coluna: {'BMI': 1169, 'MentHlth': 162, 'PhysHlth': 458, 'HighBP': 121, 'Age': 73}
+2026-12-02 22:35:50 | INFO    | TIPOS | teste | 23 colunas convertidas para inteiro
+2026-12-02 22:35:50 | INFO    | VALIDACAO FINAL | treino | ausentes: 0 | codigos invalidos: 0 | BMI fora da faixa: 0 | OK
+2026-12-02 22:35:50 | INFO    | VALIDACAO FINAL | teste | ausentes: 0 | codigos invalidos: 0 | BMI fora da faixa: 0 | OK
+2026-12-02 22:35:51 | INFO    | EXPORTACAO | saida: treino_limpo.csv | 202944 linhas x 24 colunas | hash: ea12ea37ec06e7ac
+2026-12-02 22:35:52 | INFO    | EXPORTACAO | saida: teste_limpo.csv | 50736 linhas x 24 colunas | hash: 0aa8c11e4228cc76
+2026-12-02 22:35:52 | INFO    | CONFERENCIA | mesmas colunas nos dois arquivos: OK
+2026-12-02 22:35:52 | INFO    | CONFERENCIA | alvo preservado: OK
+2026-12-02 22:35:52 | INFO    | CONFERENCIA | sem ausentes: OK
+2026-12-02 22:35:52 | INFO    | CONFERENCIA | nenhum ID nos dois conjuntos: OK
+2026-12-02 22:35:52 | INFO    | CONFERENCIA | proporcao proxima de 80/20: OK
+2026-12-02 22:35:52 | INFO    | CONFERENCIA | treino: 202944 | teste: 50736 | total: 253680 | alvo=1 no treino: 0.0942 | no teste: 0.0942
+2026-12-02 22:35:52 | INFO    | ENTRADA | arquivo bruto preservado sem alteracoes: OK
+2026-12-02 22:35:52 | INFO    | FIM DA PIPELINE | duracao: 6.4 s
