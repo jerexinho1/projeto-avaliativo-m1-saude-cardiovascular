@@ -132,9 +132,10 @@ O desenvolvimento seguiu o fluxo de branches pedido no enunciado: a branch `deve
 | `feat/graficos` | Gráficos da inspeção | #2 |
 | `feat/limpieza` | Limpeza e imputação | #3 |
 | `feat/divisao-exportacao` | Divisão, exportação, classe principal e saídas | #4 |
-| `docs/readme-decisoes` | README, decisões de limpeza e notebook | #5 |
+| `docs/readme-decisoes` | README e decisões de limpeza | #5 |
+| `feat/notebook-colab` | Notebook `projeto.ipynb` para execução no Colab | #7 |
 
-Ao final, `develop` foi integrada em `main`, que contém a versão final.
+`develop` foi integrada em `main` pelos PRs #6 e #8; `main` contém a versão final.
 
 ## Limitações e melhorias futuras
 
